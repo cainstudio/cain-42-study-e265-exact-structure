@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e265-exact-structure-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e265-exact-structure-2026-11-25/",
+   "decision_id": "fd_c0424bb809df45b5998018fe",
+   "ip_flagged": 0,
+   "merkle_root": "9ba221f4c259ff38867731e8eebdf67e8cd12777f4a1b2c23782e9726bfee236",
+   "seal_label": "OMEGA-000000221",
+   "seal_number": 221,
+   "sealed_at": "2026-11-25T13:15:45Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e265_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e265.verify.v1\", \"checks\": 71, \"passed\": 71, \"failed\": [], \"verdict\": \"NOT_SUPPORTED\"}"
+  }
+ }
+}
